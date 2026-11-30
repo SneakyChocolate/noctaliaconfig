@@ -1,0 +1,5 @@
+[shell]
+polkit_agent = true
+
+[widget.workspaces]
+hide_when_empty = true
